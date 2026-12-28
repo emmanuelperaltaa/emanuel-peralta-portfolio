@@ -12,10 +12,42 @@ export type Project = {
   description: Localized
   tags: string[]
   liveUrl: string
-  githubUrl: string
+  githubUrl?: string
+  image?: string
+  imageAlt?: Localized
 }
 
 export const PROJECTS: Project[] = [
+  {
+    title: 'Distribuidora Aconcagua',
+    kind: { en: 'Wholesale Landing', es: 'Landing Mayorista' },
+    description: {
+      en: 'Wholesale site for beauty, personal care and home brands — BIC, Issue, Algabo, Go To Be, Duracell — shipping across northeastern Argentina.',
+      es: 'Sitio mayorista de marcas de belleza, cuidado personal y hogar — BIC, Issue, Algabo, Go To Be, Duracell — con envíos a todo el Nordeste argentino.',
+    },
+    tags: ['Next.js', 'Vercel'],
+    liveUrl: 'https://distribuidora-aconcagua.vercel.app',
+    image: '/projects/distribuidora-aconcagua.webp',
+    imageAlt: {
+      en: 'Preview of the Distribuidora Aconcagua wholesale site showing its product collage and headline.',
+      es: 'Vista previa del sitio mayorista Distribuidora Aconcagua con su collage de productos y titular.',
+    },
+  },
+  {
+    title: 'atenea',
+    kind: { en: 'Aesthetic Center Site', es: 'Sitio de Centro de Estética' },
+    description: {
+      en: 'Site for an aesthetic center in Posadas: treatments, studio story, testimonials and WhatsApp booking with a calm, editorial feel.',
+      es: 'Sitio de un centro de estética en Posadas: tratamientos, estudio, testimonios y reserva por WhatsApp con una identidad editorial y calma.',
+    },
+    tags: ['HTML', 'CSS', 'Vercel'],
+    liveUrl: 'https://atenea-nine.vercel.app/atenea/index.html',
+    image: '/projects/atenea.webp',
+    imageAlt: {
+      en: 'Preview of the atenea aesthetic center site with its spa photo and wordmark.',
+      es: 'Vista previa del sitio del centro de estética atenea con su foto de spa y logotipo.',
+    },
+  },
   {
     title: 'Silicon Misiones App 1',
     kind: { en: 'Frontend App', es: 'App Frontend' },
