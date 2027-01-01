@@ -3,7 +3,6 @@ import type { Locale } from '@/lib/i18n'
 export const CONTACT_EMAIL = 'emanuelperaltaalvez@gmail.com'
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/emanuel-peralta-alvez-56057b350/'
 export const GITHUB_URL = 'https://github.com/emmanuelperaltaa'
-export const SILICON_MISIONES_GITHUB_URL = 'https://github.com/emmanuelperaltaa/entrega-tareas-silicon-misiones'
 
 type Localized = Record<Locale, string>
 
@@ -50,26 +49,26 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    title: 'Silicon Misiones App 1',
-    kind: { en: 'Frontend App', es: 'App Frontend' },
+    title: 'Memory Game',
+    kind: { en: 'Browser Game', es: 'Juego de Navegador' },
     description: {
-      en: 'Responsive frontend application with mobile-first architecture.',
-      es: 'Aplicación frontend responsive con arquitectura mobile-first.',
+      en: 'Memory card game with a move counter, a timer and a final screen.',
+      es: 'Juego de memoria con contador de movimientos, cronómetro y pantalla final.',
     },
-    tags: ['HTML', 'CSS', 'JS'],
-    liveUrl: '#',
-    githubUrl: SILICON_MISIONES_GITHUB_URL,
+    tags: ['Next.js', 'React', 'CSS'],
+    liveUrl: 'https://emmanuelperaltaa.github.io/entrega-tareas-silicon-misiones/demo/memory-game/',
+    githubUrl: 'https://github.com/emmanuelperaltaa/entrega-tareas-silicon-misiones/tree/main/memory-game-next',
   },
   {
-    title: 'Silicon Misiones App 2',
-    kind: { en: 'Web Interface', es: 'Interfaz Web' },
+    title: 'Character Counter',
+    kind: { en: 'Web Tool', es: 'Herramienta Web' },
     description: {
-      en: 'Dynamic web interface showcasing clean layout logic.',
-      es: 'Interfaz web dinámica con una lógica de layout limpia.',
+      en: 'Counts characters and words live, with a limit warning and a progress bar.',
+      es: 'Cuenta caracteres y palabras en vivo, con aviso de límite y barra de progreso.',
     },
-    tags: ['React', 'Tailwind'],
-    liveUrl: '#',
-    githubUrl: SILICON_MISIONES_GITHUB_URL,
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    liveUrl: 'https://emmanuelperaltaa.github.io/entrega-tareas-silicon-misiones/character-counter-js/',
+    githubUrl: 'https://github.com/emmanuelperaltaa/entrega-tareas-silicon-misiones/tree/main/character-counter-js',
   },
 ]
 
