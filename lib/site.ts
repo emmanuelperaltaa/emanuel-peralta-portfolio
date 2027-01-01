@@ -2,7 +2,8 @@ import type { Locale } from '@/lib/i18n'
 
 export const CONTACT_EMAIL = 'emanuelperaltaalvez@gmail.com'
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/emanuel-peralta-alvez-56057b350/'
-export const GITHUB_URL = 'https://github.com/'
+export const GITHUB_URL = 'https://github.com/emmanuelperaltaa'
+export const SILICON_MISIONES_GITHUB_URL = 'https://github.com/emmanuelperaltaa/entrega-tareas-silicon-misiones'
 
 type Localized = Record<Locale, string>
 
@@ -57,7 +58,7 @@ export const PROJECTS: Project[] = [
     },
     tags: ['HTML', 'CSS', 'JS'],
     liveUrl: '#',
-    githubUrl: GITHUB_URL,
+    githubUrl: SILICON_MISIONES_GITHUB_URL,
   },
   {
     title: 'Silicon Misiones App 2',
@@ -68,7 +69,7 @@ export const PROJECTS: Project[] = [
     },
     tags: ['React', 'Tailwind'],
     liveUrl: '#',
-    githubUrl: GITHUB_URL,
+    githubUrl: SILICON_MISIONES_GITHUB_URL,
   },
 ]
 
