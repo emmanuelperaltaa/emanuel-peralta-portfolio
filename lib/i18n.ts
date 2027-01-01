@@ -8,7 +8,7 @@ export const dictionary = {
     hero: {
       meta: [
         { label: 'role', value: ['frontend developer', 'technical creative'] },
-        { label: 'study', value: ['information systems eng.', '2nd year'] },
+        { label: 'study', value: ['information systems eng.', '3rd year'] },
         { label: 'based in', value: ['misiones, argentina', '27.36° s / 55.89° w'] },
       ],
       status: 'status',
@@ -28,7 +28,7 @@ export const dictionary = {
       label: '(02) about',
       stack: '(03) stack',
       body: [
-        '2nd-year Information Systems Engineering student',
+        '3rd-year Information Systems Engineering student',
         '',
         ' and Certified Front-End Web Developer ',
         '(Silicon Misiones)',
@@ -49,7 +49,7 @@ export const dictionary = {
     hero: {
       meta: [
         { label: 'rol', value: ['desarrollador frontend', 'creativo técnico'] },
-        { label: 'estudios', value: ['ing. en sistemas de información', '2.º año'] },
+        { label: 'estudios', value: ['ing. en sistemas de información', '3er año'] },
         { label: 'ubicación', value: ['misiones, argentina', '27.36° s / 55.89° o'] },
       ],
       status: 'estado',
@@ -69,7 +69,7 @@ export const dictionary = {
       label: '(02) sobre mí',
       stack: '(03) stack',
       body: [
-        'Estudiante de 2.º año de Ingeniería en Sistemas de Información',
+        'Estudiante de 3er año de Ingeniería en Sistemas de Información',
         '',
         ' y Desarrollador Web Front-End certificado ',
         '(Silicon Misiones)',
