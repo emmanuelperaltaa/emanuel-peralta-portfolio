@@ -1,7 +1,7 @@
 import type { Locale } from '@/lib/i18n'
 
-export const CONTACT_EMAIL = 'peraltaalvezeemanuel@gmail.com'
-export const LINKEDIN_URL = 'https://www.linkedin.com/'
+export const CONTACT_EMAIL = 'emanuelperaltaalvez@gmail.com'
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/emanuel-peralta-alvez-56057b350/'
 export const GITHUB_URL = 'https://github.com/'
 
 type Localized = Record<Locale, string>
